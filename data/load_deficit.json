@@ -1,0 +1,15 @@
+{
+  "tanggal": "2024-09-15",
+  "penyebab": "Gangguan pasokan GI induk - defisit beban puncak",
+  "deficit_mw": 12.0,
+  "deficit_mw_by_slot": [
+    12.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    9.0
+  ],
+  "slot_jam": 4,
+  "jumlah_pelanggan_terdampak": 94200
+}

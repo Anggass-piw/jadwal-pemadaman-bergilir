@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+outputs_placeholder
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.joblib
+models/*.pkl
+!models/.gitkeep

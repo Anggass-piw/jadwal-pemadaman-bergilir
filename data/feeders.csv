@@ -1,0 +1,11 @@
+feeder_id,name,substation,capacity_mw,critical_load_mw,customers,area_type
+F01,Feeder Kota 1,GI Kota,8.0,2.0,18000,perkotaan
+F02,Feeder Kota 2,GI Kota,7.0,1.5,15000,perkotaan
+F03,Feeder Industri 1,GI Timur,6.0,1.0,12500,industri
+F04,Feeder Industri 2,GI Timur,5.5,0.8,11000,industri
+F05,Feeder Perumahan 1,GI Selatan,5.0,1.0,9800,perumahan
+F06,Feeder Perumahan 2,GI Selatan,4.5,0.7,8600,perumahan
+F07,Feeder Perumahan 3,GI Barat,4.0,0.5,7200,perumahan
+F08,Feeder Pedesaan 1,GI Barat,3.5,0.4,5400,pedesaan
+F09,Feeder Pedesaan 2,GI Utara,3.0,0.3,4100,pedesaan
+F10,Feeder Pedesaan 3,GI Utara,2.5,0.2,2600,pedesaan
